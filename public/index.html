@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOURINHO — DJ &amp; Produtor | Press Kit &amp; Booking</title>
+  <meta name="description" content="Mourinho — DJ e produtor natural de Leiria, ativo desde 2011. Lançamentos, Sets, Bio, Press Kit e Booking." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <!-- IMPORTANTE: Guarda mourinho_logo_black.png e mn_music_logo_black.png na mesma pasta deste ficheiro index.html -->
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tipografia Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            base: '#0a0a0a',
+            surface: '#121212',
+            borderSubtle: '#262626',
+            textMain: '#f5f5f5',
+            textMuted: '#a3a3a3',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    ::selection {
+      background-color: #ffffff;
+      color: #0a0a0a;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #f5f5f5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeIn 0.28s ease-out forwards;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .btn-mono {
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+    .btn-mono:active {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast de Feedback -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-white text-[#0a0a0a] text-sm font-semibold tracking-wide shadow-2xl opacity-0 pointer-events-none transition-all duration-300 translate-y-2"
+  >
+    Copiado!
+  </div>
+
+  <!-- Navegação Superior Minimalista -->
+  <nav class="sticky top-0 z-40 bg-[#0a0a0a]/85 backdrop-blur-md border-b border-[#262626]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
+      <a href="#topo" class="font-display font-bold text-sm tracking-[0.25em] uppercase text-white hover:opacity-80 transition">
+        Mourinho
+      </a>
+      <div class="flex items-center gap-4 sm:gap-6 text-xs uppercase tracking-[0.15em] text-[#a3a3a3]">
+        <a href="#lancamentos" class="hover:text-white transition hidden sm:inline">Lançamentos</a>
+        <a href="#bio" class="hover:text-white transition hidden sm:inline">Bio</a>
+        <a href="#percurso" class="hover:text-white transition hidden sm:inline">Percurso</a>
+        <a href="#sets" class="hover:text-white transition hidden sm:inline">Sets</a>
+        <a href="#producao" class="hover:text-white transition hidden md:inline">Produção</a>
+        <a href="#booking" class="px-3.5 py-1.5 rounded-full border border-white text-white hover:bg-white hover:text-[#0a0a0a] transition font-medium">
+          Booking
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo Principal -->
+  <main id="topo" class="flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6">
+
+    <!-- 1. HEADER / TOPO (ESTILO LINK-IN-BIO) -->
+    <header class="pt-14 pb-12 sm:pt-20 sm:pb-16 text-center flex flex-col items-center">
+      <div class="mb-4 flex items-center justify-center w-full overflow-hidden">
+        <img
+          src="mourinho_logo_black.png"
+          alt="MOURINHO"
+          style="filter: invert(1); mix-blend-mode: screen; max-width: 280px; width: 100%; height: auto;"
+          class="mx-auto select-none"
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+        />
+        <h1
+          id="logo-fallback"
+          class="hidden font-serif text-5xl sm:text-7xl font-normal tracking-[0.22em] text-white uppercase leading-none select-none pl-[0.22em]"
+        >
+          MOURINHO
+        </h1>
+      </div>
+
+      <p class="text-xs sm:text-sm uppercase tracking-[0.22em] text-[#a3a3a3] mb-8 max-w-lg">
+        DJ &amp; Produtor &middot; Leiria, Portugal &middot; Ativo desde 2011
+      </p>
+
+      <div class="w-full max-w-md flex flex-col gap-3 mb-6">
+        <a
+          href="https://open.spotify.com/intl-pt/artist/12frD21lxdEujhOJBcjSeh"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">Spotify</span>
+          <span class="text-xs opacity-60">Ouvir &rarr;</span>
+        </a>
+
+        <a
+          href="https://music.apple.com/us/artist/mourinho-music/6805723290"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">Apple Music</span>
+          <span class="text-xs opacity-60">Ouvir &rarr;</span>
+        </a>
+
+        <a
+          href="https://tidal.com/artist/mourinho-music/85040402"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">Tidal</span>
+          <span class="text-xs opacity-60">Hi-Fi &rarr;</span>
+        </a>
+
+        <a
+          href="https://www.beatport.com/pt/artist/mourinho-por/2362755"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">Beatport</span>
+          <span class="text-xs opacity-60">Catálogo &rarr;</span>
+        </a>
+
+        <a
+          href="https://instagram.com/mourinhomusic"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">Instagram</span>
+          <span class="text-xs opacity-60">@mourinhomusic &rarr;</span>
+        </a>
+
+        <a
+          href="https://soundcloud.com/mourinhomusic"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">SoundCloud</span>
+          <span class="text-xs opacity-60">Sets &amp; Remixes &rarr;</span>
+        </a>
+
+        <!-- TODO: Substitui #mixcloud-mourinhomusic pelo URL completo do teu perfil Mixcloud -->
+        <a
+          href="#mixcloud-mourinhomusic"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">Mixcloud</span>
+          <span class="text-xs opacity-60">Radioshows &rarr;</span>
+        </a>
+
+        <a
+          href="https://www.youtube.com/@MourinhoMusic"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-mono w-full flex items-center justify-between px-5 py-3.5 rounded-xl bg-[#121212] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium tracking-wide"
+        >
+          <span class="flex items-center gap-3">YouTube</span>
+          <span class="text-xs opacity-60">@MourinhoMusic &rarr;</span>
+        </a>
+      </div>
+
+      <a
+        href="#booking"
+        class="btn-mono inline-flex items-center justify-center px-10 py-3.5 rounded-full bg-white text-[#0a0a0a] text-xs sm:text-sm font-bold uppercase tracking-[0.25em] hover:bg-[#d4d4d4]"
+      >
+        Booking
+      </a>
+    </header>
+
+    <div class="w-full h-px bg-[#262626]"></div>
+
+    <!-- 2. SECÇÃO DE LANÇAMENTOS -->
+    <section id="lancamentos" class="py-14 sm:py-20">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.25em] text-[#a3a3a3] mb-2">Destaque 2026</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-[0.12em] uppercase text-white">
+            Lançamentos
+          </h2>
+        </div>
+        <span class="text-xs uppercase tracking-[0.2em] text-[#a3a3a3]">Produção Original</span>
+      </div>
+
+      <div class="rounded-2xl bg-[#121212] border border-[#262626] p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-3 max-w-xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#262626] text-[11px] uppercase tracking-[0.2em] text-[#f5f5f5]">
+              <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+              Single &middot; 2026
+            </div>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-white tracking-wide">
+              Mourinho – Maré
+            </h3>
+            <p class="text-sm sm:text-base text-[#a3a3a3] leading-relaxed">
+              Lançamento original que reforça a sua aposta na produção própria e na consolidação da sua identidade artística.
+            </p>
+          </div>
+
+          <div class="shrink-0">
+            <a
+              href="https://volumo.com/album/853567592460-mare"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-mono inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white text-[#0a0a0a] text-xs font-bold uppercase tracking-[0.18em] hover:bg-[#d4d4d4] w-full md:w-auto"
+            >
+              Ouvir / Comprar no Volumo
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-[#262626]">
+          <p class="text-[11px] uppercase tracking-[0.2em] text-[#a3a3a3] mb-4">Disponível em</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            <a href="https://open.spotify.com/intl-pt/artist/12frD21lxdEujhOJBcjSeh" target="_blank" rel="noopener noreferrer" class="btn-mono flex items-center justify-between px-4 py-3 rounded-xl bg-[#0a0a0a] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium"><span>Spotify</span><span class="text-xs opacity-60">&nearr;</span></a>
+            <a href="https://music.apple.com/us/artist/mourinho-music/6805723290" target="_blank" rel="noopener noreferrer" class="btn-mono flex items-center justify-between px-4 py-3 rounded-xl bg-[#0a0a0a] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium"><span>Apple Music</span><span class="text-xs opacity-60">&nearr;</span></a>
+            <a href="https://tidal.com/artist/mourinho-music/85040402" target="_blank" rel="noopener noreferrer" class="btn-mono flex items-center justify-between px-4 py-3 rounded-xl bg-[#0a0a0a] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium"><span>Tidal</span><span class="text-xs opacity-60">&nearr;</span></a>
+            <a href="https://www.beatport.com/pt/artist/mourinho-por/2362755" target="_blank" rel="noopener noreferrer" class="btn-mono flex items-center justify-between px-4 py-3 rounded-xl bg-[#0a0a0a] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium"><span>Beatport</span><span class="text-xs opacity-60">&nearr;</span></a>
+            <a href="https://volumo.com/album/853567592460-mare" target="_blank" rel="noopener noreferrer" class="btn-mono flex items-center justify-between px-4 py-3 rounded-xl bg-[#0a0a0a] border border-[#262626] text-[#f5f5f5] hover:bg-white hover:text-[#0a0a0a] hover:border-white text-sm font-medium"><span>Volumo</span><span class="text-xs opacity-60">&nearr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="w-full h-px bg-[#262626]"></div>
+
+    <!-- 3. SECÇÃO DE BIO & PRESS KIT -->
+    <section id="bio" class="py-14 sm:py-20">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.25em] text-[#a3a3a3] mb-2">Press Kit Oficial</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-[0.12em] uppercase text-white">
+            Biografia
+          </h2>
+        </div>
+
+        <button
+          type="button"
+          id="copyBioBtn"
+          class="btn-mono inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#121212] border border-[#262626] text-xs uppercase tracking-[0.18em] text-white hover:bg-white hover:text-[#0a0a0a] hover:border-white cursor-pointer"
+        >
+          <span id="copyBioText">Copiar Bio (Press Kit)</span>
+        </button>
+      </div>
+
+      <div id="bioContent" class="rounded-2xl bg-[#121212] border border-[#262626] p-6 sm:p-8 space-y-5 text-[#f5f5f5]/90 text-sm sm:text-base leading-relaxed">
+        <p>
+          Mourinho - DJ e produtor natural de Leiria, ativo desde 2011, os seus sets cruzam underground e mainstream, sempre com energia e foco, explorando a dança como arte cénica. Nos remixes, imprime sempre um toque pessoal. Como produtor, lançou em 2026 o tema “Mourinho – Maré”, reforçando a sua aposta na produção original e na consolidação da sua identidade artística.
+        </p>
+      </div>
+    </section>
+
+    <div class="w-full h-px bg-[#262626]"></div>
+
+    <!-- 4. SECÇÃO CLUBES, FESTIVAIS & RÁDIOS -->
+    <section id="percurso" class="py-14 sm:py-20">
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.25em] text-[#a3a3a3] mb-2">Histórico</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-[0.12em] uppercase text-white">
+          Clubes, Festivais &amp; Rádios
+        </h2>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6" role="tablist" aria-label="Categorias do percurso">
+        <button type="button" role="tab" aria-selected="true" data-tab="clubes" class="tab-btn btn-mono px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.18em] font-medium border bg-white text-[#0a0a0a] border-white cursor-pointer">Clubes &amp; Espaços</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="festivais" class="tab-btn btn-mono px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.18em] font-medium border bg-[#121212] text-[#a3a3a3] border-[#262626] hover:text-white hover:border-white cursor-pointer">Festivais &amp; Eventos</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="radios" class="tab-btn btn-mono px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.18em] font-medium border bg-[#121212] text-[#a3a3a3] border-[#262626] hover:text-white hover:border-white cursor-pointer">Radioshows</button>
+      </div>
+
+      <div id="tab-clubes" class="tab-panel active rounded-2xl bg-[#121212] border border-[#262626] p-6 sm:p-8">
+        <div class="flex flex-wrap gap-2.5">
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Paddock Leiria</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">The Garage</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Stereogun / Technobunker</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Esplanada do Jardim</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Praia Nova Beach Club</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Koral Beach</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Noon Terrace</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Clube Suite</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Clube Musique</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">NB Figueira</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Space Club</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Kayak Ericeira</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Buda Bar</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Vintage Club</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Black &amp; White</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">CLUB IN</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-dashed border-[#262626] text-xs sm:text-sm text-[#a3a3a3]">entre outros</span>
+        </div>
+      </div>
+
+      <div id="tab-festivais" class="tab-panel rounded-2xl bg-[#121212] border border-[#262626] p-6 sm:p-8">
+        <div class="flex flex-wrap gap-2.5">
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Dark Room by KURA</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Sound Waves</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Burning Beach</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Pocaland</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Festas da Barosa</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Festival da Paz (Fátima)</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">CODE Fest</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Welcome Summer</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Hard Barbas</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">FAG (Marinha Grande)</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Porta 10</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Secret Spot (Noites Chicharo)</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Semana Académica Leiria</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Receção ao Caloiro Leiria</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Festival da Juventude SPM</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Leiria Sobre Rodas</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Fontes</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Assalto Rooftop by MIGUEL RENDEIRO (São Pedro Moel)</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Pré Jornadas 23 (MG)</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-[#262626] text-xs sm:text-sm text-[#f5f5f5]">Cartel 87</span>
+          <span class="px-3.5 py-2 rounded-lg bg-[#0a0a0a] border border-dashed border-[#262626] text-xs sm:text-sm text-[#a3a3a3]">além de vários eventos institucionais e privados</span>
+        </div>
+      </div>
+
+      <div id="tab-radios" class="tab-panel rounded-2xl bg-[#121212] border border-[#262626] p-6 sm:p-8">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="p-4 rounded-xl bg-[#0a0a0a] border border-[#262626]"><p class="text-[11px] uppercase tracking-[0.2em] text-[#a3a3a3] mb-1">Internacional</p><p class="text-sm sm:text-base font-medium text-white">Long DJs Night (Espanha)</p></div>
+          <div class="p-4 rounded-xl bg-[#0a0a0a] border border-[#262626]"><p class="text-[11px] uppercase tracking-[0.2em] text-[#a3a3a3] mb-1">Nacional</p><p class="text-sm sm:text-base font-medium text-white">Rádio Clube DJ de Portugal</p></div>
+          <div class="p-4 rounded-xl bg-[#0a0a0a] border border-[#262626]"><p class="text-[11px] uppercase tracking-[0.2em] text-[#a3a3a3] mb-1">Regional</p><p class="text-sm sm:text-base font-medium text-white">Rádio Marinhense</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="w-full h-px bg-[#262626]"></div>
+
+    <!-- 5. SECÇÃO DE SETS & MIXES -->
+    <section id="sets" class="py-14 sm:py-20">
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.25em] text-[#a3a3a3] mb-2">Áudio &amp; Vídeo</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-[0.12em] uppercase text-white">
+          Sets &amp; Mixes
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a href="https://soundcloud.com/mourinhomusic" target="_blank" rel="noopener noreferrer" class="btn-mono group rounded-2xl bg-[#121212] border border-[#262626] p-6 flex flex-col justify-between gap-6 hover:bg-white hover:text-[#0a0a0a] hover:border-white">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-[#a3a3a3] group-hover:text-[#0a0a0a]/60 mb-2">Streaming</p>
+            <h3 class="font-display text-xl font-bold tracking-wide">SoundCloud</h3>
+            <p class="text-sm text-[#a3a3a3] group-hover:text-[#0a0a0a]/80 mt-2">Sets ao vivo, remixes e edições com identidade própria.</p>
+          </div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em]">Ouvir agora &nearr;</span>
+        </a>
+
+        <!-- TODO: Substitui #mixcloud-mourinhomusic pelo URL completo do teu perfil Mixcloud -->
+        <a href="#mixcloud-mourinhomusic" class="btn-mono group rounded-2xl bg-[#121212] border border-[#262626] p-6 flex flex-col justify-between gap-6 hover:bg-white hover:text-[#0a0a0a] hover:border-white">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-[#a3a3a3] group-hover:text-[#0a0a0a]/60 mb-2">Sessões Longas</p>
+            <h3 class="font-display text-xl font-bold tracking-wide">Mixcloud</h3>
+            <p class="text-sm text-[#a3a3a3] group-hover:text-[#0a0a0a]/80 mt-2">Radioshows e sessões completas sem interrupções.</p>
+          </div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em]">Ouvir agora &nearr;</span>
+        </a>
+
+        <a href="https://www.youtube.com/@MourinhoMusic" target="_blank" rel="noopener noreferrer" class="btn-mono group rounded-2xl bg-[#121212] border border-[#262626] p-6 flex flex-col justify-between gap-6 hover:bg-white hover:text-[#0a0a0a] hover:border-white">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-[#a3a3a3] group-hover:text-[#0a0a0a]/60 mb-2">Vídeo Sets</p>
+            <h3 class="font-display text-xl font-bold tracking-wide">YouTube</h3>
+            <p class="text-sm text-[#a3a3a3] group-hover:text-[#0a0a0a]/80 mt-2">Atuações em vídeo, aftermovies e lançamentos.</p>
+          </div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em]">Ver canal &nearr;</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="w-full h-px bg-[#262626]"></div>
+
+    <!-- 6. SECÇÃO DE BOOKING & CONTACTOS -->
+    <section id="booking" class="py-14 sm:py-20">
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.25em] text-[#a3a3a3] mb-2">Agenciamento &amp; Imprensa</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-[0.12em] uppercase text-white">
+          Booking &amp; Contactos
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+        <a href="tel:+351916794968" class="btn-mono group rounded-2xl bg-[#121212] border border-[#262626] p-6 flex flex-col justify-between gap-4 hover:bg-white hover:text-[#0a0a0a] hover:border-white">
+          <p class="text-[11px] uppercase tracking-[0.22em] text-[#a3a3a3] group-hover:text-[#0a0a0a]/60">Booking &mdash; Tiago</p>
+          <div class="flex items-center justify-between"><span class="font-display text-2xl sm:text-3xl font-bold tracking-wider">916 794 968</span><span class="text-xs uppercase tracking-[0.18em] font-semibold">Ligar &nearr;</span></div>
+        </a>
+
+        <a href="tel:+351915346166" class="btn-mono group rounded-2xl bg-[#121212] border border-[#262626] p-6 flex flex-col justify-between gap-4 hover:bg-white hover:text-[#0a0a0a] hover:border-white">
+          <p class="text-[11px] uppercase tracking-[0.22em] text-[#a3a3a3] group-hover:text-[#0a0a0a]/60">Booking &mdash; Pedro</p>
+          <div class="flex items-center justify-between"><span class="font-display text-2xl sm:text-3xl font-bold tracking-wider">915 346 166</span><span class="text-xs uppercase tracking-[0.18em] font-semibold">Ligar &nearr;</span></div>
+        </a>
+      </div>
+
+      <div class="rounded-2xl bg-[#121212] border border-[#262626] p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.22em] text-[#a3a3a3] mb-1">Promos &amp; Demos</p>
+          <a href="mailto:tiagomourinhomusic@gmail.com" class="font-display text-lg sm:text-xl font-semibold text-white hover:underline break-all">
+            tiagomourinhomusic@gmail.com
+          </a>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="copyEmailBtn" class="btn-mono px-4 py-2.5 rounded-xl bg-[#0a0a0a] border border-[#262626] text-xs uppercase tracking-[0.16em] text-white hover:bg-white hover:text-[#0a0a0a] hover:border-white cursor-pointer">Copiar Email</button>
+          <a href="mailto:tiagomourinhomusic@gmail.com" class="btn-mono px-4 py-2.5 rounded-xl bg-white text-[#0a0a0a] text-xs uppercase tracking-[0.16em] font-bold hover:bg-[#d4d4d4]">Enviar</a>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col items-center justify-center opacity-85">
+        <img
+          src="mn_music_logo_black.png"
+          alt="Mourinho Music"
+          style="filter: invert(1); mix-blend-mode: screen; max-width: 120px; width: 100%; height: auto;"
+          class="select-none"
+          onerror="this.style.display='none'; document.getElementById('booking-logo-fallback').classList.remove('hidden');"
+        />
+        <span id="booking-logo-fallback" class="hidden font-serif text-sm tracking-[0.45em] text-white uppercase pl-[0.45em]">m u s i c</span>
+      </div>
+    </section>
+
+    <div class="w-full h-px bg-[#262626]"></div>
+
+    <!-- 7. SECÇÃO ÁREA DE PRODUÇÃO (ACESSO RESTRITO) -->
+    <section id="producao" class="py-14 sm:py-20">
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.25em] text-[#a3a3a3] mb-2">Área Privada</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-[0.12em] uppercase text-white">
+          Produção &amp; Rider Técnico
+        </h2>
+      </div>
+
+      <div class="rounded-2xl bg-[#121212] border border-[#262626] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-xl">
+          <p class="text-sm sm:text-base text-[#f5f5f5] font-medium">
+            Acesso exclusivo para promotores e equipas técnicas
+          </p>
+          <p class="text-sm text-[#a3a3a3] leading-relaxed">
+            Faz o download do rider técnico e dos materiais de produção. A pasta no Google Drive está restrita — o acesso é libertado por convite de email.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+          <a
+            href="https://drive.google.com/drive/folders/18-s5jq2s1Kg9IAYq-Ea2eMiHl-6Oybcd"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-mono inline-flex items-center justify-center px-6 py-3 rounded-xl bg-white text-[#0a0a0a] text-xs font-bold uppercase tracking-[0.16em] hover:bg-[#d4d4d4]"
+          >
+            Rider Técnico (Drive) &nearr;
+          </a>
+          <a
+            href="mailto:tiagomourinhomusic@gmail.com?subject=Pedido%20de%20Acesso%20-%20Rider%20e%20V%C3%ADdeos%20de%20Produ%C3%A7%C3%A3o"
+            class="btn-mono inline-flex items-center justify-center px-6 py-3 rounded-xl bg-[#0a0a0a] border border-[#262626] text-xs uppercase tracking-[0.16em] text-white hover:bg-white hover:text-[#0a0a0a] hover:border-white"
+          >
+            Pedir Acesso
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. FOOTER MINIMALISTA -->
+  <footer class="border-t border-[#262626] py-10 px-4 text-center">
+    <div class="max-w-4xl mx-auto flex flex-col items-center gap-4">
+      <img
+        src="mn_music_logo_black.png"
+        alt="Mourinho Music"
+        style="filter: invert(1); mix-blend-mode: screen; max-width: 120px; width: 100%; height: auto;"
+        class="opacity-90 select-none"
+        onerror="this.style.display='none'; document.getElementById('footer-logo-fallback').classList.remove('hidden');"
+      />
+      <span id="footer-logo-fallback" class="hidden font-serif text-sm tracking-[0.45em] text-white uppercase pl-[0.45em]">m u s i c</span>
+      <p class="text-xs text-[#a3a3a3] tracking-wide">&copy; 2026 Mourinho Music. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('toast');
+      let toastTimer;
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.remove('opacity-0', 'translate-y-2');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-2');
+        }, 2200);
+      }
+
+      function copyText(text, successMessage) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'absolute';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMessage);
+        } catch (err) {
+          showToast('Não foi possível copiar.');
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      const copyBioBtn = document.getElementById('copyBioBtn');
+      const copyBioText = document.getElementById('copyBioText');
+      if (copyBioBtn) {
+        copyBioBtn.addEventListener('click', () => {
+          const bioParagraphs = document.querySelectorAll('#bioContent p');
+          const fullBio = Array.from(bioParagraphs)
+            .map((p) => p.textContent.trim().replace(/\s+/g, ' '))
+            .join('\n\n');
+          copyText(fullBio, 'Bio copiada!');
+          copyBioText.textContent = 'Bio copiada!';
+          setTimeout(() => {
+            copyBioText.textContent = 'Copiar Bio (Press Kit)';
+          }, 2200);
+        });
+      }
+
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', () => {
+          copyText('tiagomourinhomusic@gmail.com', 'Email copiado!');
+        });
+      }
+
+      const tabButtons = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-tab');
+          tabButtons.forEach((b) => {
+            b.setAttribute('aria-selected', 'false');
+            b.classList.remove('bg-white', 'text-[#0a0a0a]', 'border-white');
+            b.classList.add('bg-[#121212]', 'text-[#a3a3a3]', 'border-[#262626]');
+          });
+          btn.setAttribute('aria-selected', 'true');
+          btn.classList.remove('bg-[#121212]', 'text-[#a3a3a3]', 'border-[#262626]');
+          btn.classList.add('bg-white', 'text-[#0a0a0a]', 'border-white');
+          tabPanels.forEach((panel) => panel.classList.remove('active'));
+          const activePanel = document.getElementById('tab-' + target);
+          if (activePanel) activePanel.classList.add('active');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
